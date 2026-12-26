@@ -3,7 +3,7 @@
 <title>Mekhrnur: фотокниги</title>
 <meta name="description" content="Сервис и редактор фотокниг на русском и узбекском. Человек выбирает фото с телефона, страница сама раскладывает их по разворотам, проверяет тёмные и маленькие снимки, даёт править страницы и обложку, выбрать один из 12 стилей, фильтры, наклейки, надписи и QR-код на видео, оформить заказ с подарочной коробкой и сохраняет PDF для печати. Есть экран владельца с заказами и ценами. Вишнёвый фон, раскрытая книга, редактор с разворотами. Русский и узбекский интерфейс. Другие названия: конструктор фотоальбома, фотокнига онлайн.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@500&family=Lora:wght@400;500&family=Onest:wght@400;500;600&family=Yeseva+One&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Amatic+SC:wght@700&family=Bad+Script&family=Caveat:wght@500&family=Comfortaa:wght@600&family=Cormorant:wght@600&family=Forum&family=Great+Vibes&family=Lora:wght@400&family=Marck+Script&family=Montserrat:wght@500&family=Onest:wght@400;500;600&family=Oswald:wght@500&family=Pacifico&family=Philosopher&family=Playfair+Display:wght@500&family=Poiret+One&family=Shantell+Sans:wght@500&family=Unbounded:wght@500&family=Vollkorn&family=Yeseva+One&display=swap">
 <link rel="stylesheet" href="app.css">
 <meta name="robots" content="noindex"></head><body>
 <main id="home">
@@ -20,13 +20,14 @@
     </div>
   </section>
   <section class="band mine" id="mine" hidden></section>
+  <section class="band shw" id="show" hidden></section>
   <section class="band id" id="idea"><h2>У каждой истории своя обложка</h2><p class="lead">Возьмите готовую идею и вставьте свои фото. Название, цвет и рисунок можно поменять.</p><div id="icat" class="seg"></div><div id="ideas"></div>
     <ol class="steps"><li><svg><use href="#t-photos"/></svg><b>Выберите фото</b><span>Хоть двести сразу, прямо из галереи.</span></li><li><svg><use href="#t-book"/></svg><b>Посмотрите книгу</b><span>Она уже разложена по главам. Поправьте, что хочется.</span></li><li><svg><use href="#t-check"/></svg><b>Закажите</b><span>Проверка покажет слабые снимки до печати.</span></li></ol></section>
   <section class="band sv" id="more"><h2>Не хотите собирать в одиночку</h2><div class="svg">
     <article><h3>Соберём за вас</h3><p>Пришлите фото и пару слов о событии. Покажем макет, напечатаем, когда понравится.</p><button class="go" data-a="svc" data-v="help">Отправить фото</button></article>
     <article><h3>Общий альбом</h3><p>Гости свадьбы или весь класс добавляют фото по одной ссылке, без регистрации.</p><button class="ghost" data-a="svc" data-v="album">Создать альбом</button></article>
     <article><h3>Подарочный сертификат</h3><p>Подарите книгу, которую человек соберёт со своими снимками.</p><button class="ghost" data-a="svc" data-v="gift">Выбрать сумму</button></article></div></section>
-  <section class="band st" id="styles"><h2>Двенадцать характеров для одной истории</h2><p class="lead">Стиль меняет всю книгу сразу: фон, узор, шрифт, форму снимков и наклейки.</p><div id="sty"></div></section>
+  <section class="band st" id="styles"><h2>Восемнадцать характеров для одной истории</h2><p class="lead">Стиль меняет всю книгу сразу: фон, узор, шрифты, рамки, форму снимков и наклейки.</p><div id="sty"></div></section>
   <section class="band tk" id="live"><div id="talk"></div><div><h2>Книга, которая умеет говорить</h2><p>Поставьте на страницу QR-код со ссылкой на видео. Наведите телефон, и свечи задуют снова.</p><button class="ghost" data-a="demo">Попробовать в примере</button></div></section>
   <section class="band fm" id="formats">
     <h2>Форматы и цены</h2>
@@ -87,5 +88,5 @@
 <symbol id="t-cover" viewBox="0 0 24 24"><path d="M6 3h12a1 1 0 011 1v16a1 1 0 01-1 1H6a2 2 0 01-2-2V5a2 2 0 012-2zM8 3v18"/><path d="M11 8h5"/></symbol>
 <symbol id="t-book" viewBox="0 0 24 24"><path d="M12 6C9 4 5 4 3 5v14c2-1 6-1 9 1 3-2 7-2 9-1V5c-2-1-6-1-9 1zM12 6v14"/></symbol>
 <symbol id="t-check" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l3 3 5-6"/></symbol></defs></svg>
-<script src="web.js"></script><script src="scenes.js"></script><script src="qr.js"></script><script src="tpl.js"></script><script src="app.js"></script>
+<script src="gallery.js"></script><script src="web.js"></script><script src="scenes.js"></script><script src="qr.js"></script><script src="tpl.js"></script><script src="app.js"></script>
 </body></html>
