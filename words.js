@@ -28,6 +28,10 @@ window.WORDS = {
     ['Загадай желание', 'Tilak tila'], ['Ещё на год интереснее', 'Yana bir yilga qiziqarliroq'], ['Свечи, торт и любимые люди', 'Shamlar, tort va yaqin insonlar'], ['Сегодня твой день', 'Bugun sening kuning'],
     ['Мне сегодня …', 'Bugun men … yoshga toʻldim'], ['Подарок угадали', 'Sovgʻani topib olishdi'], ['Будь здоров и счастлив', 'Sogʻ va baxtli boʻl'], ['За столом все, кого люблю', 'Dasturxonda sevganlarim jam'],
     ['Желаю тебе…', 'Senga tilagim…']] },
+  beshik: { n: 'Бешик-туй~Beshik toʻyi', t: [
+    ['Добро пожаловать в наш дом, малыш', 'Xonadonimizga xush kelibsan, chaqaloq'], ['Первый сон в бешике', 'Beshikdagi ilk uyqu'], ['Бешик муборак!', 'Beshik muborak boʻlsin!'], ['Бабушка запеленала сама', 'Buvijon oʻzi yoʻrgakladi'],
+    ['Этот бешик качал ещё папу', 'Bu beshikda dadasi ham uxlagan'], ['Алла, алла, спи, мой свет', 'Alla, alla, uxla, nurim'], ['Гости приехали с подарками', 'Mehmonlar sovgʻalar bilan keldi'], ['Имя малышу выбрал…', 'Chaqaloqqa ism tanlagan…'],
+    ['Расти здоровым, всем на радость', 'Sogʻ-salomat ulgʻay, hammaning quvonchi boʻl'], ['Пусть жизнь будет долгой и счастливой', 'Umring uzoq, baxting butun boʻlsin']] },
   hol: { n: 'Праздник~Bayram', t: [
     ['С праздником!', 'Bayram muborak!'], ['Навруз в нашем доме', 'Uyimizda Navroʻz'], ['Сумаляк варили всю ночь', 'Tun boʻyi sumalak pishirdik'], ['Хайит муборак!', 'Hayit muborak!'],
     ['С Новым годом!', 'Yangi yilingiz bilan!'], ['До полуночи пять минут', 'Yarim tunga besh daqiqa qoldi'], ['Дом пахнет праздником', 'Uydan bayram hidi keladi'], ['Гостей много не бывает', 'Mehmonning koʻpi boʻlmaydi'],

@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Amatic+SC:wght@700&family=Bad+Script&family=Caveat:wght@500&family=Comfortaa:wght@600&family=Cormorant:wght@600&family=Forum&family=Great+Vibes&family=Lora:wght@400&family=Marck+Script&family=Montserrat:wght@500&family=Onest:wght@400;500;600&family=Oswald:wght@500&family=Pacifico&family=Philosopher&family=Playfair+Display:wght@500&family=Poiret+One&family=Shantell+Sans:wght@500&family=Unbounded:wght@500&family=Vollkorn&family=Yeseva+One&display=swap">
 <link rel="stylesheet" href="app.css">
-<meta name="robots" content="noindex"></head><body>
+<meta name="robots" content="noindex"><meta property="og:type" content="website"><meta property="og:site_name" content="Mekhrnur"><meta property="og:title" content="Mekhrnur: фотокниги из ваших снимков"><meta property="og:description" content="Выберите фото в телефоне, и книга сложится сама. Бешик-туй, свадьба, первый год малыша, путешествия."><meta property="og:url" content="https://mastertorun.github.io/mekhrnur/"><meta property="og:image" content="https://mastertorun.github.io/mekhrnur/share.jpg"><meta property="og:image:type" content="image/jpeg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Обложки фотокниг Mekhrnur"><meta property="og:locale" content="ru_RU"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Mekhrnur: фотокниги из ваших снимков"><meta name="twitter:description" content="Выберите фото в телефоне, и книга сложится сама. Бешик-туй, свадьба, первый год малыша, путешествия."><meta name="twitter:image" content="https://mastertorun.github.io/mekhrnur/share.jpg"></head><body>
 <main id="home">
   <section class="hero"><svg id="rosb" viewBox="0 0 200 200" aria-hidden="true"></svg>
     <nav><b class="logo">Mekhrnur</b><a href="#idea">Идеи</a><a href="#styles">Стили</a><a href="#formats">Форматы и цены</a><a href="#print">Как напечатается</a><a href="#faq">Вопросы</a><span class="sp"></span><span class="lang"><button data-a="lang" data-v="ru" aria-pressed="true">Рус</button><button data-a="lang" data-v="uz" aria-pressed="false">Oʻzb</button></span><button data-a="admin" class="lnk">Управление</button><claude-share></claude-share></nav>
@@ -13,8 +13,10 @@
       <div class="htext">
         <h1>Фотокнига, которая собирается сама</h1>
         <p>Выберите снимки в телефоне. Книга сложится по датам, повторы отложатся, а тёмные кадры подсветятся до печати.</p>
+        <p id="prb" hidden></p>
         <div class="cta"><button class="go" data-a="pick">Выбрать фото</button><button class="ghost" data-a="demo" id="demoBtn">Открыть пример</button></div>
         <small>Без регистрации. До заказа снимки остаются на вашем устройстве.</small>
+        <button class="lk hop" data-a="bfopen">Есть копия книги? Открыть файл</button>
       </div>
       <button class="hbook" data-a="demo" aria-label="Открыть пример книги"></button>
     </div>
@@ -76,6 +78,7 @@
 <div id="load" hidden><div><b id="lt"></b><progress id="lp" max="1" value="0"></progress></div></div>
 <div id="toast" role="status" hidden></div>
 <input id="file" type="file" accept="image/*" multiple hidden>
+<input id="file3" type="file" hidden>
 <input id="file2" type="file" accept="image/*" multiple hidden>
 <svg hidden><defs>
 <symbol id="i-back" viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></symbol>
