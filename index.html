@@ -8,7 +8,7 @@
 <meta name="robots" content="noindex"></head><body>
 <main id="home">
   <section class="hero"><svg id="rosb" viewBox="0 0 200 200" aria-hidden="true"></svg>
-    <nav><b class="logo">Mekhrnur</b><a href="#idea">Идеи</a><a href="#styles">Стили</a><a href="#formats">Форматы и цены</a><a href="#print">Как напечатается</a><span class="sp"></span><span class="lang"><button data-a="lang" data-v="ru" aria-pressed="true">Рус</button><button data-a="lang" data-v="uz" aria-pressed="false">Oʻzb</button></span><button data-a="admin" class="lnk">Управление</button><claude-share></claude-share></nav>
+    <nav><b class="logo">Mekhrnur</b><a href="#idea">Идеи</a><a href="#styles">Стили</a><a href="#formats">Форматы и цены</a><a href="#print">Как напечатается</a><a href="#faq">Вопросы</a><span class="sp"></span><span class="lang"><button data-a="lang" data-v="ru" aria-pressed="true">Рус</button><button data-a="lang" data-v="uz" aria-pressed="false">Oʻzb</button></span><button data-a="admin" class="lnk">Управление</button><claude-share></claude-share></nav>
     <div class="hgrid">
       <div class="htext">
         <h1>Фотокнига, которая собирается сама</h1>
@@ -21,6 +21,7 @@
   </section>
   <section class="band mine" id="mine" hidden></section>
   <section class="band shw" id="show" hidden></section>
+  <section class="band mb" id="minib"><div id="mba"></div><div><h2>Мини-книга за пару минут</h2><p>Двадцать фото, один аккуратный стиль, одна цена. Хороша на память о поездке и как подарок на каждый день.</p><b class="mpr" id="mbp"></b><button class="go" data-a="svc" data-v="mini">Собрать мини-книгу</button></div></section>
   <section class="band id" id="idea"><h2>У каждой истории своя обложка</h2><p class="lead">Возьмите готовую идею и вставьте свои фото. Название, цвет и рисунок можно поменять.</p><div id="icat" class="seg"></div><div id="ideas"></div>
     <ol class="steps"><li><svg><use href="#t-photos"/></svg><b>Выберите фото</b><span>Хоть двести сразу, прямо из галереи.</span></li><li><svg><use href="#t-book"/></svg><b>Посмотрите книгу</b><span>Она уже разложена по главам. Поправьте, что хочется.</span></li><li><svg><use href="#t-check"/></svg><b>Закажите</b><span>Проверка покажет слабые снимки до печати.</span></li></ol></section>
   <section class="band sv" id="more"><h2>Не хотите собирать в одиночку</h2><div class="svg">
@@ -47,6 +48,7 @@
       <p>Экран светится, бумага нет, поэтому снимки в книге обычно темнее. Включите «Как на бумаге» и осветлите всё тёмное одной кнопкой.</p>
       <ul><li><b>Маленькие снимки</b> отмечаются сразу, с причиной и заменой на месте.</li><li><b>Подписи</b> стоят в безопасной зоне: под обрез они не попадут.</li><li><b>Любой шаг</b> можно отменить и вернуть. Книга сохраняется сама.</li></ul></div>
   </section>
+  <section class="band fq" id="faq"><h2>Частые вопросы</h2><div id="fql" class="nm"></div></section>
   <footer class="band"><b class="logo">Mekhrnur</b><p>Рабочий прототип. Приём оплаты и печать ещё не подключены, но готовый макет можно сохранить в PDF и отдать в типографию. Снимки в примере нарисованы.</p><button class="ghost" data-a="admin">Управление заказами</button></footer>
 </main>
 
@@ -88,5 +90,5 @@
 <symbol id="t-cover" viewBox="0 0 24 24"><path d="M6 3h12a1 1 0 011 1v16a1 1 0 01-1 1H6a2 2 0 01-2-2V5a2 2 0 012-2zM8 3v18"/><path d="M11 8h5"/></symbol>
 <symbol id="t-book" viewBox="0 0 24 24"><path d="M12 6C9 4 5 4 3 5v14c2-1 6-1 9 1 3-2 7-2 9-1V5c-2-1-6-1-9 1zM12 6v14"/></symbol>
 <symbol id="t-check" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l3 3 5-6"/></symbol></defs></svg>
-<script src="gallery.js"></script><script src="web.js"></script><script src="scenes.js"></script><script src="qr.js"></script><script src="tpl.js"></script><script src="app.js"></script>
+<script src="gallery.js"></script><script src="web.js"></script><script src="scenes.js"></script><script src="qr.js"></script><script src="tpl.js"></script><script src="words.js"></script><script src="app.js"></script>
 </body></html>
