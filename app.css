@@ -421,3 +421,10 @@ svg.wi{width:24px;height:24px;flex:none;fill:none;stroke:currentColor;stroke-wid
 .ocl,.ocv{display:contents}.oct{justify-items:center;gap:12px}.oct>*>*{justify-self:start}.oct h1{order:1;margin:0!important}.oct #ocv{order:2;justify-self:stretch;display:grid;justify-items:center}.oct .rn{order:3;justify-self:center!important}.oct .ocp{order:4}.oct .row{order:5}.oct .lead{order:6}.oct .note{order:7}#occ h1{font-size:clamp(29px,8.6vw,40px)}}
 @media(max-width:350px){.sti strong{font-size:18px}.sti b{font-size:13.5px}.sti small{font-size:12.5px}}
 #pgp .pgh{padding-bottom:0}#setp{padding-top:14px}@media(max-width:860px){#setp h2{margin-bottom:0;font-size:26px}#setp .lead{display:none}#setp .stg{margin-top:24px}}
+
+/* v21: вид набора и три цены внутри */
+.skd{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px;background:var(--card);border-radius:14px;padding:4px;max-width:560px;box-shadow:inset 0 0 0 1px var(--line)}.skd button{min-height:48px;border-radius:11px;font-weight:600;font-size:16px;padding:4px}.skd [aria-pressed=true]{background:var(--ink);color:var(--pow)}.skl{margin:0;color:var(--mut)}.set1 small{display:block;margin-top:4px}
+.stp .f-ve{width:min(150px,54%)}.sts article{grid-template-rows:auto auto 1fr auto auto}
+@media(max-width:860px){.skd button{font-size:15px}.sti .stp .f-ve,#home .sti .stp .f-ve{width:60px!important}.sti .gbx+.f-ve,#home .sti .gbx+.f-ve{width:56px!important}#setp .stg,#sets .stg{margin-top:16px}.sti b{font-size:14.5px}#sets,#setp{gap:12px}}
+@media(max-width:350px){.skd button{font-size:14px}.sti b{font-size:12.8px}}
+#setp{display:grid;gap:14px}#setp h2{margin:0}@media(max-width:350px){.sti .gbx,#home .sti .gbx{width:78px;height:84px}.sti .gbx+.b3,#home .sti .gbx+.b3{width:54px!important}.sti .stp .b3,#home .sti .stp .b3{width:52px!important}.sti .gbx+.f-ve,#home .sti .gbx+.f-ve{width:46px!important}}
