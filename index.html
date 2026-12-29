@@ -1,14 +1,14 @@
 <!DOCTYPE html>
 <html lang="ru"><head><meta charset="utf-8">
 <title>Mekhrnur: фотокниги</title>
-<meta name="description" content="Сервис и редактор фотокниг на русском и узбекском. Человек выбирает фото с телефона, страница сама раскладывает их по разворотам, проверяет тёмные и маленькие снимки, даёт править страницы и обложку, выбрать один из 12 стилей, фильтры, наклейки, надписи и QR-код на видео, оформить заказ с подарочной коробкой и сохраняет PDF для печати. Есть экран владельца с заказами и ценами. Светлый фон, раскрытая книга, редактор с разворотами. Русский и узбекский интерфейс. Другие названия: конструктор фотоальбома, фотокнига онлайн.">
+<meta name="description" content="Сервис и редактор фотокниг на русском и узбекском. Человек выбирает фото с телефона, страница сама раскладывает их по разворотам, проверяет тёмные и маленькие снимки, даёт править страницы и обложку, выбрать один из 12 стилей, фильтры, наклейки, надписи и QR-код на видео, оформить заказ с подарочной коробкой и сохраняет PDF для печати. Светлый фон, раскрытая книга, редактор с разворотами. Русский и узбекский интерфейс. Другие названия: конструктор фотоальбома, фотокнига онлайн.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Amatic+SC:wght@700&family=Bad+Script&family=Caveat:wght@500&family=Comfortaa:wght@600&family=Cormorant:wght@500;600&family=Forum&family=Great+Vibes&family=Lora:wght@400&family=Marck+Script&family=Montserrat:wght@500&family=Onest:wght@400;500;600&family=Oswald:wght@500&family=Pacifico&family=Philosopher&family=Playfair+Display:wght@500&family=Poiret+One&family=Shantell+Sans:wght@500&family=Unbounded:wght@500&family=Vollkorn&family=Yeseva+One&display=swap">
 <link rel="stylesheet" href="app.css">
 <meta name="robots" content="noindex"><link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="icons/icon-180.png"><meta name="apple-mobile-web-app-title" content="Mekhrnur"><meta name="theme-color" content="#24423e"><meta property="og:type" content="website"><meta property="og:site_name" content="Mekhrnur"><meta property="og:title" content="Mekhrnur: фотокниги из ваших снимков"><meta property="og:description" content="Выберите фото в телефоне, и книга сложится сама. Бешик-туй, свадьба, первый год малыша, путешествия."><meta property="og:url" content="https://mastertorun.github.io/mekhrnur/"><meta property="og:image" content="https://mastertorun.github.io/mekhrnur/share.jpg"><meta property="og:image:type" content="image/jpeg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Обложки фотокниг Mekhrnur"><meta property="og:locale" content="ru_RU"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Mekhrnur: фотокниги из ваших снимков"><meta name="twitter:description" content="Выберите фото в телефоне, и книга сложится сама. Бешик-туй, свадьба, первый год малыша, путешествия."><meta name="twitter:image" content="https://mastertorun.github.io/mekhrnur/share.jpg"></head><body>
 <main id="home">
   <section class="hero">
-    <nav><b class="logo">Mekhrnur</b><a href="#idea">Идеи</a><a href="#styles">Стили</a><a href="#formats">Форматы и цены</a><a href="#print">Как напечатается</a><a href="#faq">Вопросы</a><span class="sp"></span><span class="lang"><button data-a="lang" data-v="ru" aria-pressed="true">Рус</button><button data-a="lang" data-v="uz" aria-pressed="false">Oʻzb</button></span><button data-a="lg" class="aa" id="aa" aria-pressed="false" aria-label="Крупный текст">Аа</button><button data-a="admin" class="lnk">Управление</button><claude-share></claude-share></nav>
+    <nav><b class="logo">Mekhrnur</b><a href="#idea">Идеи</a><a href="#styles">Стили</a><a href="#prices">Цены</a><a href="#faq">Вопросы</a><span class="sp"></span><span class="lang"><button data-a="lang" data-v="ru" aria-pressed="true">Рус</button><button data-a="lang" data-v="uz" aria-pressed="false">Oʻzb</button></span><button data-a="lg" class="aa" id="aa" aria-pressed="false" aria-label="Крупный текст">Аа</button><claude-share></claude-share></nav>
     <div class="hgrid">
       <div class="htext">
         <h1>Фотокнига, которая собирается сама</h1>
@@ -16,31 +16,36 @@
         <p id="prb" hidden></p>
         <div class="cta"><button class="go" data-a="pick">Выбрать фото</button><button class="ghost" data-a="demo" id="demoBtn">Открыть пример</button></div>
         <small>Без регистрации. До заказа снимки остаются на вашем устройстве.</small>
-        <button class="lk hop" data-a="svc" data-v="choose">Помогите выбрать книгу: три вопроса</button>
-        <button class="lk hop cpy" data-a="bfopen">Есть копия книги? Открыть файл</button>
+        <p class="iab" id="iab" hidden>Чтобы отправить заказ, откройте сайт в Safari или Chrome: внутри этого приложения файлы могут не сохраниться.</p>
       </div>
       <button class="hbook" data-a="demo" aria-label="Открыть пример книги"></button>
     </div>
   </section>
   <section class="band mine" id="mine" hidden></section>
-  <section class="band" id="sea" hidden></section>
   <section class="band shw" id="show" hidden></section>
   <section class="band mb" id="minib"><div id="mba"></div><div><h2>Мини-книга за пару минут</h2><p>Двадцать фото, один аккуратный стиль, одна цена. Хороша на память о поездке и как подарок на каждый день.</p><b class="mpr" id="mbp"></b><button class="go" data-a="svc" data-v="mini">Собрать мини-книгу</button></div></section>
-  <section class="band id" id="idea"><h2>У каждой истории своя обложка</h2><p class="lead">Возьмите готовую идею и вставьте свои фото. Название, цвет и рисунок можно поменять.</p><div id="icat" class="seg"></div><div id="ideas"></div>
-    <ol class="steps"><li><svg><use href="#t-photos"/></svg><b>Выберите фото</b><span>Хоть двести сразу, прямо из галереи.</span></li><li><svg><use href="#t-book"/></svg><b>Посмотрите книгу</b><span>Она уже разложена по главам. Поправьте, что хочется.</span></li><li><svg><use href="#t-check"/></svg><b>Закажите</b><span>Проверка покажет слабые снимки до печати.</span></li></ol></section>
+  <section class="band pth" id="ways"><h2>Как вам удобнее</h2><div class="svg">
+    <article><h3>Соберу сам</h3><p>Выберите фото, и книга сложится сама. Останется полистать и заказать.</p><button class="go" data-a="pick">Выбрать фото</button><button class="lk" data-a="svc" data-v="choose">Помогите выбрать: три вопроса</button></article>
+    <article><h3>Соберите за меня</h3><p>Напишите пару слов о событии и пришлите фото в Telegram. Макет покажем до печати.</p><button class="ghost" data-a="svc" data-v="help">Оставить заявку</button></article>
+    <article><h3>Подарок</h3><p>Подарите сертификат, и человек соберёт книгу со своими снимками.</p><button class="ghost" data-a="svc" data-v="gift">Выбрать сумму</button></article></div></section>
+  <section class="band id" id="idea"><h2>Начните с готовой идеи</h2><p class="lead">Нажмите на обложку и вставьте свои фото.</p><div id="sixd"></div><div id="six"></div><button class="ghost" data-a="svc" data-v="styles">Все идеи и стили</button></section>
   <section class="band" id="sets"></section>
-  <section class="band sv" id="more"><h2>Не хотите собирать в одиночку</h2><div class="svg">
-    <article><h3>Соберём за вас</h3><p>Пришлите фото и пару слов о событии. Покажем макет, напечатаем, когда понравится.</p><button class="go" data-a="svc" data-v="help">Отправить фото</button></article>
-    <article><h3>Общий альбом</h3><p>Гости свадьбы или весь класс добавляют фото по одной ссылке, без регистрации.</p><button class="ghost" data-a="svc" data-v="album">Создать альбом</button></article>
-    <article><h3>Подарочный сертификат</h3><p>Подарите книгу, которую человек соберёт со своими снимками.</p><button class="ghost" data-a="svc" data-v="gift">Выбрать сумму</button></article>
-    <article><h3>Себе и родителям</h3><p>Одна книга вам, копии бабушкам и дедушкам. Всё в одном заказе и со скидкой.</p><button class="ghost" data-a="pick">Начать с фото</button></article></div></section>
+  <section class="band fq" id="faq"><h2>Частые вопросы</h2><div><div id="fql" class="nm"></div><button class="ghost" data-a="fqa" id="fqa">Все вопросы</button></div></section>
+  <footer class="band"><b class="logo">Mekhrnur</b><p>Рабочий прототип. Приём оплаты и печать ещё не подключены, но готовый макет можно сохранить в PDF и отдать в типографию. Снимки в примере нарисованы.</p><div class="ftr"><button class="lk" data-a="svc" data-v="styles">Все стили</button><button class="lk" data-a="svc" data-v="prices">Цены</button><button class="lk cpy" data-a="bfopen">Есть копия книги? Открыть файл</button><button class="lk" id="inst" data-a="inst" hidden>Поставить значок</button><button class="lk" id="admb" data-a="admin" hidden>Управление</button></div></footer>
+</main>
+<main id="pgs" hidden>
+  <div class="pgh"><header><button class="ic" data-a="home" aria-label="На главную"><svg><use href="#i-back"/></svg></button><span class="lang"><button data-a="lang" data-v="ru" aria-pressed="true">Рус</button><button data-a="lang" data-v="uz" aria-pressed="false">Oʻzb</button></span></header><h1>Идеи, коллекции и стили</h1><p class="lead">Выберите обложку или стиль, остальное сложится само.</p></div>
+  <section class="band" id="sea" hidden></section>
+  <section class="band idl"><h2>У каждой истории своя обложка</h2><p class="lead">Возьмите готовую идею и вставьте свои фото. Название, цвет и рисунок можно поменять.</p><div id="icat" class="seg"></div><div id="ideas"></div>
+</section>
   <section class="band" id="coll"></section>
-  <section class="band st" id="styles"><h2>Восемнадцать характеров для одной истории</h2><p class="lead">Стиль меняет всю книгу сразу: фон, узор, шрифты, рамки, форму снимков и наклейки.</p><div id="sty"></div></section>
+  <section class="band st" id="stl"><h2>Восемнадцать характеров для одной истории</h2><p class="lead">Стиль меняет всю книгу сразу: фон, узор, шрифты, рамки, форму снимков и наклейки.</p><div id="sty"></div></section>
   <section class="band tk" id="live"><div id="talk"></div><div><h2>Книга, которая умеет говорить</h2><p>Поставьте на страницу QR-код со ссылкой на видео. Наведите телефон, и свечи задуют снова.</p><button class="ghost" data-a="demo">Попробовать в примере</button></div></section>
+</main>
+<main id="pgp" hidden>
+  <div class="pgh"><header><button class="ic" data-a="home" aria-label="На главную"><svg><use href="#i-back"/></svg></button><span class="lang"><button data-a="lang" data-v="ru" aria-pressed="true">Рус</button><button data-a="lang" data-v="uz" aria-pressed="false">Oʻzb</button></span></header><h1>Цены</h1><p class="lead">Страниц столько, сколько нужно вам: от 20 до 120, с шагом в две. Цена меняется сразу.</p></div>
   <section class="band fm" id="formats">
-    <h2>Форматы и цены</h2>
-    <p class="lead">Страниц столько, сколько нужно вам: от 20 до 120, с шагом в две. Цена меняется сразу.</p>
-    <div id="fmts"></div>
+        <div id="fmts"></div>
     <div class="calc">
       <label for="cp">Страниц: <b id="cpv">40</b></label><input id="cp" type="range" min="20" max="120" step="2" value="40">
       <div class="seg" id="cc" role="group" aria-label="Обложка"></div>
@@ -51,15 +56,16 @@
     <button class="lk" data-a="size">Показать размер рядом с рукой</button>
     <p class="note">Цены примерные, пока не выбрана типография. Доставка в них не входит.</p>
   </section>
+  <section class="band"><ol class="steps"><li><svg><use href="#t-photos"/></svg><b>Выберите фото</b><span>Хоть двести сразу, прямо из галереи.</span></li><li><svg><use href="#t-book"/></svg><b>Посмотрите книгу</b><span>Она уже разложена по главам. Поправьте, что хочется.</span></li><li><svg><use href="#t-check"/></svg><b>Закажите</b><span>Проверка покажет слабые снимки до печати.</span></li></ol></section>
+  <section class="band sv kitb"><div class="svg">
+    <article><h3>Себе и родителям</h3><p>Одна книга вам, копии бабушкам и дедушкам. Всё в одном заказе и со скидкой.</p><button class="ghost" data-a="pick">Начать с фото</button></article>
+    <article id="albc" hidden><h3>Общий альбом</h3><p>Гости свадьбы или весь класс добавляют фото по одной ссылке, без регистрации.</p><button class="ghost" data-a="svc" data-v="album">Создать альбом</button></article></div></section>
   <section class="band pr" id="print">
     <div class="ba" id="ba"><img alt="Кот на окне, снимок как в телефоне"><img class="after" alt="Тот же снимок после осветления"><i></i><input id="bar" type="range" min="0" max="100" value="50" aria-label="Сравнить до и после"></div>
     <div><h2>Тёмные фото видно до печати, а не после</h2>
       <p>Экран светится, бумага нет, поэтому снимки в книге обычно темнее. Включите «Как на бумаге» и осветлите всё тёмное одной кнопкой.</p>
       <ul><li><b>Маленькие снимки</b> отмечаются сразу, с причиной и заменой на месте.</li><li><b>Подписи</b> стоят в безопасной зоне: под обрез они не попадут.</li><li><b>Любой шаг</b> можно отменить и вернуть. Книга сохраняется сама.</li></ul></div>
   </section>
-  <section class="band fq" id="faq"><h2>Частые вопросы</h2><div id="fql" class="nm"></div></section>
-  <section class="band" id="inst" hidden><p>Mekhrnur можно держать на экране телефона и собирать книгу без интернета.</p><button class="ghost" data-a="inst">Поставить значок</button></section>
-  <footer class="band"><b class="logo">Mekhrnur</b><p>Рабочий прототип. Приём оплаты и печать ещё не подключены, но готовый макет можно сохранить в PDF и отдать в типографию. Снимки в примере нарисованы.</p><button class="ghost" data-a="admin">Управление заказами</button></footer>
 </main>
 
 <div id="ed" hidden>
