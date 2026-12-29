@@ -42,5 +42,9 @@ window.WORDS = {
   gran: { n: 'Бабушке и дедушке~Buvi va boboga', t: [
     ['Спасибо за ваши руки и сердце', 'Mehnatkash qoʻllaringiz va mehringiz uchun rahmat'], ['С любовью от внуков', 'Nabiralardan mehr bilan'], ['Самый вкусный плов на свете', 'Dunyodagi eng mazali osh'], ['Вы научили нас…', 'Siz bizga oʻrgatdingiz…'],
     ['Будьте здоровы, живите долго', 'Sogʻ boʻling, umringiz uzoq boʻlsin'], ['Дом, где нас всегда ждут', 'Bizni doim kutadigan uy'], ['Молодые и красивые', 'Yosh va chiroyli paytlar']] },
+  rod: { n: 'Книга рода~Shajara', t: [
+    ['Отсюда начались мы', 'Biz shu yerdan boshlanganmiz'], ['Имя, которое носят внуки', 'Nabiralar ham shu ismda'], ['Он построил этот дом', 'Bu uyni u qurgan'], ['Она помнила всех по именам', 'U hammani ismi bilan eslardi'], ['Мы похожи, правда?', 'Oʻxshaymiz, toʻgʻrimi?'], ['Год на обороте: …', 'Orqasidagi yil: …'], ['Рассказала бабушка', 'Buvim aytib bergan'], ['Кто это? Спросите у …', 'Bu kim? Buni … biladi']] },
+  umra: { n: 'Умра и хадж~Umra va haj', t: [
+    ['День, к которому я шёл всю жизнь', 'Umrim davomida kutgan kunim'], ['Тишина перед рассветом', 'Tong oldidagi sukunat'], ['Мы дошли', 'Yetib keldik'], ['За родителей', 'Ota-onam haqqiga'], ['Мои спутники: …', 'Yoʻldoshlarim: …'], ['Хочу вернуться сюда', 'Bu yerga yana qaytmoqchiman'], ['Дома нас ждали', 'Uyda bizni kutishdi'], ['Да примет Аллах', 'Alloh qabul qilsin']] },
   pet: { n: 'Питомец~Uy hayvoni', t: [
     ['Хозяин дома', 'Uyning xoʻjayini'], ['Это не я', 'Bu men emasman'], ['Занят: сплю', 'Bandman: uxlayapman'], ['Лучший друг', 'Eng yaxshi doʻst'], ['Лапы, усы и хитрый взгляд', 'Panjalar, moʻylov va ayyor nigoh'], ['Ты обещал погулять', 'Sayr qilamiz degandingiz']] } };
