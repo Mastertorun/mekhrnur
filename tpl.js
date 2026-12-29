@@ -24,7 +24,7 @@ const TPL = {
   confetti: { n: 'Конфетти~Konfetti', g: 'deco', lay: 'c2', m: 'r', st: [['confetti', 1, .82, .26, .26, 0], ['confetti', 0, .18, .74, .24, 30]] },
   hearts: { n: 'Сердца~Yuraklar', g: 'deco', lay: 'l3', m: 'r', st: [['heart', 0, .56, .1, .12, 12], ['heart', 4, .6, .9, .08, -14]] },
   snowy: { n: 'Снежная~Qorli', g: 'deco', lay: 'c2', m: 'r', bg: 12, pt: 'snow', st: [['snow', 5, .81, .26, .2, 0], ['snow', 5, .19, .74, .15, 0]] },
-  suzani: { n: 'Сюзане~Soʻzana', g: 'deco', lay: 'n9', bg: 7, pt: 'ros', st: [['ros', 0, .5, .85, .2, 0]] },
+  suzani: { n: 'Венок~Gulchambar', g: 'deco', lay: 'n9', bg: 7, pt: 'ros', st: [['ros', 0, .5, .85, .2, 0]] },
   vows: { n: 'Он и она~U va u', g: 'theme', lay: 'n6', m: 'a', st: [['rings', 1, .5, .5, .13, 0]], f: [[.72, .27, .36, 'Что он сказал~U nima dedi', .15, 4], [.28, .75, .36, 'Что она ответила~U nima deb javob berdi', .15, 4]] },
   wishes: { n: 'Пожелания гостей~Mehmonlar tilagi', g: 'theme', lay: 'text', st: [['heart', 0, .86, .1, .1, 12]], f: [[.5, .27, .78, 'Гости напишут ручкой прямо в книге~Mehmonlar kitobga ruchkada yozadi', .15, 3, 'Пожелания~Tilaklar', 1], [.5, .7, .78, '~', .15, 4, 'Нам на память~Bizga esdalik', 1]] },
   baby: { n: 'Мой месяц~Mening oyim', g: 'theme', lay: 'n7', m: 'o', st: [['star', 1, .8, .14, .1, 12], ['cloud', 4, .18, .2, .14, 0]], f: [[.25, .7, .36, 'Например: 6 200 г~Masalan: 6 200 g', .15, 1, 'Вес~Vazn'], [.75, .7, .36, 'Например: 61 см~Masalan: 61 sm', .15, 1, 'Рост~Boʻy'], [.5, .87, .8, 'Первая улыбка, первый зуб…~Ilk tabassum, ilk tish…', .15, 2, 'Чему научился~Nimani oʻrgandi']] },
