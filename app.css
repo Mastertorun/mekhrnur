@@ -577,3 +577,9 @@ dialog#rd[open]{grid-template-rows:auto minmax(0,1fr) auto auto;overscroll-behav
 @media(max-width:860px){.phg{grid-template-columns:minmax(0,1fr)}.phl{order:2;gap:14px}.phl figure+figure{margin-top:0}.pht{display:contents}.pht h2{order:0}.pht .lead{order:1}.phd{order:3;gap:18px 20px}.prz th,.prz td{font-size:15px;padding-right:6px}.prz thead th{font-size:14px}}
 @media(max-width:480px){.phd{grid-template-columns:minmax(0,1fr)}.rmd{padding:0 11px;font-size:14px}.rh{gap:0;padding-left:14px}#rd .rh .ic{width:44px}}
 @media(max-width:860px) and (orientation:landscape){.rht{display:none}}
+
+/* Простой режим: сетка и карта; прозрачный лист в заказе */
+#ord dt.ftw{grid-column:1/-1}#ord .ftw input{width:100%;min-height:48px;padding:10px 14px;margin-top:6px;font:inherit;color:inherit;background:var(--card);border:1.5px solid var(--line);border-radius:6px}#ord dt.ftw{margin-top:-4px}a.ghost{color:inherit}.icb{justify-self:start}
+#ed.ez #panel .seg{flex:none}#ed.ez #panel:has(.ezm){background:inherit}.ezm h3{margin:0}
+@media(max-width:860px) and (min-height:701px){#ed.ez:not(:has(.crop,.tray,#cap,#kv,.iss,.stys,.ezm)){grid-template-rows:54px minmax(0,1fr) 70px 344px}}
+@media(max-width:860px){#ed.ez:has(.ezm){grid-template-rows:54px minmax(0,1fr) 0 50%!important}#ed.ez:has(.ezm) #strip,#ed.ez:has(.ezm) #tabs{display:none!important}#ed.ez:has(.ezm) aside{grid-template:minmax(0,1fr)/minmax(0,1fr)}.ezm{position:sticky;top:-14px;z-index:2;background:inherit;margin:-14px -16px 0;padding:10px 16px}}
