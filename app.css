@@ -610,3 +610,4 @@ dialog#rd[open]{grid-template-rows:auto minmax(0,1fr) auto auto;overscroll-behav
 .dgw~.row{gap:10px 22px}
 dialog#rd:not([open]){display:none!important}#pk label:has(#dgc){display:grid;gap:10px;margin:16px 0}#dgc{width:100%;box-sizing:border-box;font:inherit;font-size:16px;padding:12px;border:1px solid var(--line,#0003);border-radius:8px;background:var(--card);color:inherit}
 .msg p{overflow-wrap:anywhere}
+.unl{display:grid;gap:8px;justify-items:start;margin:18px 0}.unl p{margin:0}.unb,.unb label{display:grid;gap:12px}.unb>button{justify-self:start}.unb ul{list-style:none;margin:0;padding:0;display:grid;gap:18px}.unb li{display:grid;gap:8px;justify-items:start}.unb li b{overflow-wrap:anywhere}

@@ -1,5 +1,5 @@
 // Работа без интернета. Своё берём из сети, а без связи из сохранённой копии. Фото и книги сюда не попадают: они лежат в памяти браузера.
-const C = 'mekhrnur-27', FILES = ['./', 'app.css', 'app.js', 'scenes.js', 'tpl.js', 'qr.js', 'gallery.js', 'words.js', 'geo.js', 'faces.js', 'theme.js', 'pwa.js', 'web.js', 'supabase.js', 'config.js', 'server.js', 'icons/icon-192.png'];
+const C = 'mekhrnur-27b', FILES = ['./', 'app.css', 'app.js', 'scenes.js', 'tpl.js', 'qr.js', 'gallery.js', 'words.js', 'geo.js', 'faces.js', 'theme.js', 'pwa.js', 'web.js', 'supabase.js', 'config.js', 'server.js', 'icons/icon-192.png'];
 const LIBS = ['fonts.googleapis.com', 'fonts.gstatic.com', 'cdnjs.cloudflare.com', 'cdn.jsdelivr.net'];
 let off = 0; // страница открылась из копии: остальные файлы тоже берём из копии, чтобы не смешать две версии
 self.addEventListener('install', e => { self.skipWaiting(); e.waitUntil(caches.open(C).then(c => Promise.all(FILES.map(f => fetch(f, { cache: 'reload' }).then(r => r.ok && c.put(f, r)).catch(() => 0))))); });
