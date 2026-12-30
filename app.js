@@ -372,12 +372,15 @@ function build(f, keep, dens = 1, forceP) {
   const body = all.slice(0, N > 3 ? -1 : N), last = N > 3 ? all[N - 1] : null;
   let ch = []; body.forEach(p => { const k = key(p); if (!ch.length || ch.at(-1).k != k) ch.push({ k, t: name(p), a: [] }); ch.at(-1).a.push(p); });
   if (ch.length < 2 || ch.length > 14) ch = [{ a: body }];
-  const per = [1.15, 1.8, 3.2][dens], P = forceP || clamp(2 * Math.ceil((N / per + ch.length + 2) / 2), MINP, MAXP), S2 = (P - 2) / 2;
-  if (ch.length > S2 * .6) ch = [{ a: body }];
+  const per = [1.15, 1.8, 3.2][dens], pgs = () => forceP || clamp(2 * Math.ceil((N / per + ch.length + 2) / 2), MINP, MAXP); if (ch.length > (pgs() - 2) / 2 * .6) ch = [{ a: body }]; const P = pgs(), S2 = (P - 2) / 2;
   // развороты по главам, пропорционально числу снимков
   const left = S2 - ch.length, tot = body.length || 1; let used = 0;
   ch.forEach(c => { c.x = left * c.a.length / tot; c.n = 1 + Math.floor(c.x); used += c.n; });
   [...ch].sort((a, b) => b.x % 1 - a.x % 1).slice(0, S2 - used).forEach(c => c.n++);
+  // Глава с одним снимком не должна тянуть за собой пустые развороты: лишние отдаём главам, где снимков больше
+  const wst = c => 2 * c.n - (c.t ? 1 : 0) - c.a.length;
+  for (let i = 0; i < 99; i++) { const A = ch.filter(c => c.n > 1).sort((a, b) => wst(b) - wst(a))[0], B = [...ch].sort((a, b) => wst(a) - wst(b))[0]; if (!A || A == B || wst(A) <= 0 || wst(A) <= wst(B) + 2) break; A.n--; B.n++; }
+  for (let i = 0; i < 99; i++) { const A = ch.find(c => c.n > 1 && c.n > c.a.length), B = [...ch].sort((a, b) => b.a.length - b.n - a.a.length + a.n)[0]; if (!A || B.n >= B.a.length) break; A.n--; B.n++; }
   const pages = [{ lay: 'text', s: [], t: (keep?.title || (shop.lang == 'uz' ? uzc('Bizning yil') : 'Наш год')) + '\n' + d0.getFullYear(), bg: 0 }]; let prev = '', turn = 0;
   const mk = ps => {
     if (!ps.length) return { lay: 'text', s: [], t: '', bg: 0 };
